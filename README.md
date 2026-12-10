@@ -8,4 +8,4 @@ git status - checks on staging area files
 git commit -m "first commit" - confirm file to be pushed  
 git remote add origin <repositary links> - connects to repositary on github  
 git push -u origin main - ushes files to repositary  
-check file repositary
+check file on repositories
