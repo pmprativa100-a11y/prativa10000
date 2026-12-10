@@ -1,0 +1,10 @@
+GIT PUSH
+cd <file path>
+pwd - present working directory
+git init - initialized git
+git add .- adds file from local
+ls - list
+git status - checks on staging area files
+git commit -m "first commit" - confirm file to be pushed
+git remote add origin <repositary links> - connects to repositary on github
+git push -u origin main - ushes files to repositary
